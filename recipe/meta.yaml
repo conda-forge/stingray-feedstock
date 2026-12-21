@@ -1,13 +1,13 @@
 {% set name = "stingray" %}
-{% set version = "2.3.2" %}
+{% set version = "2.4.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: ac1f7838612600f4c330967064118f5a85515f514c1ddaab3e7e0ed5dbf4ea1b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: bd3c2f9a3f789c27175e25d267823040bc4a992c11e8871a5b89b12d101579c6
 
 build:
   number: 0
