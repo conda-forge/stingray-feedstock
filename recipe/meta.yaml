@@ -1,5 +1,5 @@
 {% set name = "stingray" %}
-{% set version = "2.4.0" %}
+{% set version = "2.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: bd3c2f9a3f789c27175e25d267823040bc4a992c11e8871a5b89b12d101579c6
+  sha256: 70f1bc632d3d6981cae8c56192a7ff7a26ff8cef764988681d2a58774803805a
 
 build:
   number: 0
